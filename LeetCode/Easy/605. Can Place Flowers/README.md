@@ -4,7 +4,7 @@
 
 ### 성능 요약
 
-메모리: 19.4 MB (Beats 95.05%), 시간: 5 ms (Beats 90.50%), 언어: Python
+메모리: 19.6 MB (Beats 24.56%), 시간: 7 ms (Beats 76.37%), 언어: Python
 
 ### 분류
 
@@ -12,6 +12,6 @@ Array, Greedy
 
 ### 제출 일자
 
-2026년 12월 01일 16:45:14
+2026년 12월 01일 16:45:51
 
 > 출처: LeetCode, https://leetcode.com/

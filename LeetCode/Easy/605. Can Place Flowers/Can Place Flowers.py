@@ -22,10 +22,8 @@ class Solution:
             if flower[i] == 0 and flower[i-1] == 0 and flower[i+1] == 0:
                 flower[i] = 1
                 cnt += 1
-        if  cnt >= n:
-            return True
-        else:
-            return False
+
+        return True if cnt >= n else False
             
 
 
